@@ -1,0 +1,26 @@
+
+---
+
+## 📄 .gitignore  
+
+Since you’re using **Node.js for bootstrap-icons**, here’s the right `.gitignore`:  
+
+```gitignore
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
